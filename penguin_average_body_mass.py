@@ -14,3 +14,9 @@ def read_data(filename):
         data = list(reader)
 
     return data 
+
+def group_body_mass(data):
+  """
+  Group body mass mearsurements by penguin species.
+  Skip rows with missing body mass values.
+  """
