@@ -68,3 +68,10 @@ def write_results(results, filename):
       # Write each species and its average.
       for species, average in results.items():
           writer.writerow([species, round(average, 2)])
+
+def main():
+  """
+  Run the complete penguin body mass analysis.
+  """
+  input_filename = "penguins.csv"
+  output_filename = "penguin_average_body_mass.csv"
