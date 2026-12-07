@@ -20,11 +20,11 @@ The variables include species, island, bill length, bill depth, flipper length, 
 
 This program uses the following functions:
 
-read_data(filename) – Opens and reads the CSV file and returns the information as a list of dictionaries.
-group_body_mass(data) – Groups the body mass measurements by penguin species and skips missing values.
-calculate_average(grouped_data) – Calculates the average body mass for each penguin species.
-write_results(results, filename) – Writes the calculated averages into a new CSV output file.
-main() – Runs the program by calling the other functions in the correct order.
+- read_data(filename) – Opens and reads the CSV file and returns the information as a list of dictionaries.
+- group_body_mass(data) – Groups the body mass measurements by penguin species and skips missing values.
+- calculate_average(grouped_data) – Calculates the average body mass for each penguin species.
+- write_results(results, filename) – Writes the calculated averages into a new CSV output file.
+- main() – Runs the program by calling the other functions in the correct order.
 
 # How to Run the Program
 
@@ -54,10 +54,10 @@ The penguin dataset was obtained from Kaggle:
 The dataset contains information about penguin species, island locations, bill measurements, flipper lengths, body mass, sex, and year.
 
 # Project Files
-penguin_average_body_mass.py – Main Python program.
-penguins.csv – Original Kaggle dataset.
-penguin_average_body_mass.csv – Output file containing the calculated averages.
-README.md – Project description and instructions.
+- penguin_average_body_mass.py – Main Python program.
+- penguins.csv – Original Kaggle dataset.
+- penguin_average_body_mass.csv – Output file containing the calculated averages.
+- README.md – Project description and instructions.
 
 # Project Responsibility
 This is an individual project. I am responsible for designing, developing, testing, and maintaining the entire program, including all functions and the final output.
