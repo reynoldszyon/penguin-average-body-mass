@@ -20,3 +20,23 @@ def group_body_mass(data):
   Group body mass mearsurements by penguin species.
   Skip rows with missing body mass values.
   """
+species_masses = {}
+
+    for row in data:
+        species = row["species"]
+        body_mass = row["body_mass_g"]
+
+        # Skip missing body mass values.
+        if body_mass is None or body_mass.strip().upper() in ("", "NA", "N/A"):
+            continue
+
+        mass = float(body_mass)
+
+        # Create a list for each species if it does not exist.
+        if species not in species_masses:
+            species_masses[species] = []
+
+        # Add the body mass to the correct species.
+        species_masses[species].append(mass)
+
+    return species_masses
