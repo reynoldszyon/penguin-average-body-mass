@@ -54,3 +54,8 @@ def calculate_average(grouped_data):
           averages[species] = average
         
   return averages
+
+def write_results(results, filename):
+  """
+  Write the average body mass results to a new CSV file.
+  """
