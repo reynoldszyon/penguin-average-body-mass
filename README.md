@@ -14,6 +14,7 @@ The dataset contains information about three penguin species:
 - Adelie
 - Chinstrap
 - Gentoo
+
 The variables include species, island, bill length, bill depth, flipper length, body mass, sex, and year.
 
 # Python Functions
