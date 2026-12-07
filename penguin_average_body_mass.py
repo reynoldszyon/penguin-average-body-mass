@@ -40,3 +40,10 @@ species_masses = {}
         species_masses[species].append(mass)
 
     return species_masses
+
+def calculate_average(grouped_data):
+  """
+  Calculate the average body mass for each penguin species.
+  Return a dictionary containing the averages.
+  """"
+  averages = {}
