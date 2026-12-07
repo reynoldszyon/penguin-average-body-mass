@@ -59,3 +59,12 @@ def write_results(results, filename):
   """
   Write the average body mass results to a new CSV file.
   """
+  with open(filename, "w", newline="", encoding="utf-8") as file:
+      writer = csv.writer(file)
+
+      # Write the column headings.
+      writer.writerow(["species", "average_body_mass_g"])
+
+      # Write each species and its average.
+      for species, average in results.items():
+          writer.writerow([species, round(average, 2)])
