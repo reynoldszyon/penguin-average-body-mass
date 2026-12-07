@@ -45,6 +45,14 @@ Gentoo - 5,076.02 grams
 
 The results show the average body mass for each of the three penguin species.
 
+## Dataset Source
+
+The penguin dataset was obtained from Kaggle:
+
+[Palmer Archipelago (Antarctica) Penguin Data](https://www.kaggle.com/datasets/larsen0966/penguins)
+
+The dataset contains information about penguin species, island locations, bill measurements, flipper lengths, body mass, sex, and year.
+
 # Project Files
 penguin_average_body_mass.py – Main Python program.
 penguins.csv – Original Kaggle dataset.
@@ -53,4 +61,3 @@ README.md – Project description and instructions.
 
 # Project Responsibility
 This is an individual project. I am responsible for designing, developing, testing, and maintaining the entire program, including all functions and the final output.
-
