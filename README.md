@@ -39,9 +39,9 @@ python penguin_average_body_mass.py
 # Results
 The program calculates the following average body masses using the dataset:
 
-Adelie - 3,700.66 grams,
-Chinstrap - 3,733.09 grams,
-Gentoo - 5,076.02 grams
+- Adelie - 3,700.66 grams
+- Chinstrap - 3,733.09 grams
+- Gentoo - 5,076.02 grams
 
 The results show the average body mass for each of the three penguin species.
 
