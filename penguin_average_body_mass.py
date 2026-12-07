@@ -98,3 +98,6 @@ def main():
   print("--------------------------------------")
   print(f"Results saved to {output_filename}")
 
+# Start the program
+if __name__ == "__main__":
+    main()
