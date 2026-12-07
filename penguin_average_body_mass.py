@@ -13,7 +13,7 @@ def read_data(filename):
         reader = csv.DictReader(file)
         data = list(reader)
 
-    return data 
+  return data 
 
 def group_body_mass(data):
   """
@@ -22,24 +22,24 @@ def group_body_mass(data):
   """
 species_masses = {}
 
-    for row in data:
-        species = row["species"]
-        body_mass = row["body_mass_g"]
+for row in data:
+    species = row["species"]
+    body_mass = row["body_mass_g"]
 
-        # Skip missing body mass values.
-        if body_mass is None or body_mass.strip().upper() in ("", "NA", "N/A"):
-            continue
+    # Skip missing body mass values.
+    if body_mass is None or body_mass.strip().upper() in ("", "NA", "N/A"):
+        continue
 
-        mass = float(body_mass)
+    mass = float(body_mass)
 
-        # Create a list for each species if it does not exist.
-        if species not in species_masses:
-            species_masses[species] = []
+    # Create a list for each species if it does not exist.
+    if species not in species_masses:
+        species_masses[species] = []
 
-        # Add the body mass to the correct species.
-        species_masses[species].append(mass)
+    # Add the body mass to the correct species.
+    species_masses[species].append(mass)
 
-    return species_masses
+return species_masses
 
 def calculate_average(grouped_data):
   """
@@ -47,3 +47,10 @@ def calculate_average(grouped_data):
   Return a dictionary containing the averages.
   """"
   averages = {}
+  
+  for species, masses in grouped_data.items():
+      if len(masses) > 0:
+          average = sum(masses) / len(masses)
+          averages[species] = average
+        
+  return averages
