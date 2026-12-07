@@ -75,3 +75,26 @@ def main():
   """
   input_filename = "penguins.csv"
   output_filename = "penguin_average_body_mass.csv"
+  
+  # Step 1: Read the dataset.
+  penguins = read_data(input_filename)
+
+  # Step 2: Group body mass measurements by species.
+  grouped_masses = group_body_mass(penguins)
+
+  # Step 3: Calculate the average body mass.
+  averages = calculate_average(grouped_masses)
+
+  # Step 4: Save the results to a CSV file.
+  write_results(averages, output_filename)
+
+  # Step 5: Display the results.
+  print("Average body mass by penguin species:")
+  print("--------------------------------------")
+
+  for species, average in averages.items():
+      print(f"{species}: {average:.2f} grams")
+
+  print("--------------------------------------")
+  print(f"Results saved to {output_filename}")
+
